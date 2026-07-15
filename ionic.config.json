@@ -1,0 +1,7 @@
+{
+  "name": "catalogo-restaurantes",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
