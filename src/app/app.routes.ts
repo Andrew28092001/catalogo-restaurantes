@@ -1,14 +1,23 @@
 import { Routes } from '@angular/router';
 
 export const routes: Routes = [
+
   {
     path: '',
-    redirectTo: 'folder/inbox',
-    pathMatch: 'full',
+    redirectTo: 'home',
+    pathMatch: 'full'
   },
+
   {
-    path: 'folder/:id',
+    path: 'home',
     loadComponent: () =>
-      import('./folder/folder.page').then((m) => m.FolderPage),
+      import('./home/home.page').then(m => m.HomePage)
   },
+
+  {
+    path: 'favorites',
+    loadComponent: () =>
+      import('./pages/favorites/favorites.page').then(m => m.FavoritesPage)
+  }
+
 ];
